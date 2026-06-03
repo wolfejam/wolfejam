@@ -1,16 +1,19 @@
-## Hi there 👋
+<p align="center">
+  <a href="https://faf.one/blog/wjttc-faf-aware">
+    <img src="https://faf.one/blog/wjttc-orange-cars.png" width="600" alt="1977 Ford Escort Mk2 & McLaren F1 in papaya orange" />
+  </a>
+</p>
 
-<!--
-**wolfejam/wolfejam** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 👋 wolfejam
 
-Here are some ideas to get you started:
+Parked handle — my active account is **[@Wolfe-Jam](https://github.com/Wolfe-Jam)**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### FAF — the context layer for AI
+2 IANA-registered formats: **Context** (`.faf`) + **Memory** (`.fafm`).
+
+- 🌐 **[faf.one](https://faf.one)**
+- 📦 Repos & releases → **[@Wolfe-Jam](https://github.com/Wolfe-Jam)**
+- 🧡 Sponsor → **[github.com/sponsors/Wolfe-Jam](https://github.com/sponsors/Wolfe-Jam)**
+
+*Everything lives at [@Wolfe-Jam](https://github.com/Wolfe-Jam).*
+🏎️💨
